@@ -59,10 +59,10 @@ DHT sensor library by Adafruit（DHT11）
 库安装步骤：Arduino IDE → 项目 → 加载库 → 管理库，搜索名称安装
 ⚙️ 配置说明（修改代码顶部 WiFi 参数）
 cpp
-const char* ssid     = "TP-LINK_AD1B";     //你的WiFi名称
-const char* password = "18639200996";      //你的WiFi密码
+const char* ssid     = "TP-LINK_###";     //你的WiFi名称
+const char* password = "18########96";      //你的WiFi密码
 
-第一次烧录前，务必修改为自己家里 WiFi 信息
+第一次烧录前，务必修改为自己的 WiFi 信息
 🧾 完整源代码
 cpp
 #include <ESP8266WiFi.h>
@@ -73,8 +73,8 @@ cpp
 #include <DHT.h>
 
 //==================== WiFi配置，修改这里====================
-const char* ssid     = "TP-LINK_AD1B";
-const char* password = "18639200996";
+const char* ssid     = "TP-LINK_###";
+const char* password = "18#######96";
 //===========================================================
 
 //蜂鸣器配置（低电平触发蜂鸣器）
